@@ -1,5 +1,3 @@
-# Basics
-
 ## Routing
 Every Saphpi app always have a variable which contain the app object itself. You can make Saphpi app by using `new` keyword like object instantiation in general. ie,
 ```php

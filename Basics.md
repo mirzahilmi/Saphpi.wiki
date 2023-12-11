@@ -1,5 +1,5 @@
 ## Routing
-Every Saphpi app always have a variable which contain the app object itself. You can make Saphpi app by using `new` keyword like object instantiation in general. ie,
+Every Saphpi `publix/index.php` always have a variable which contain the app object itself. You can make Saphpi app by using `new` keyword like object instantiation in general. ie,
 ```php
 $app = new Application();
 ```    
